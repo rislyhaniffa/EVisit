@@ -1,0 +1,471 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{2528BA03-0941-417D-BD02-F66D7E9D49B7}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>EIDScanV2</RootNamespace>
+    <AssemblyName>EIDScanV2</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>eid.ico</ApplicationIcon>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignAssembly>false</SignAssembly>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyOriginatorKeyFile>sign.pfx</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>Properties\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="IDCardToolkit, Version=1.0.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\EIDScanApp\bin\Debug\IDCardToolkit.dll</HintPath>
+    </Reference>
+    <Reference Include="itextsharp, Version=5.0.5.0, Culture=neutral, PublicKeyToken=8354ae6d2174ddca, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\EIDScanApp\bin\Debug\itextsharp.dll</HintPath>
+    </Reference>
+    <Reference Include="KeyGenerator, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\KeyGenerator.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <SpecificVersion>False</SpecificVersion>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+      <HintPath>..\EIDScanApp\bin\Debug\Microsoft.Office.Interop.Excel.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="PreEmptive.Attributes, Version=2.0.0.0, Culture=neutral, PublicKeyToken=0a50e0ef4ca013fe">
+      <HintPath>..\packages\PreEmptive.Protection.Checks.Attributes.2.0.0\lib\net11\PreEmptive.Attributes.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SQLite, Version=1.0.110.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\EIDScanApp\bin\Debug\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Text.Json, Version=4.0.1.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AccessIDViewModel.cs" />
+    <Compile Include="Buttons.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Column.cs" />
+    <Compile Include="ConnectionHelper.cs" />
+    <Compile Include="DataSource.cs" />
+    <Compile Include="Dongle.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAlTayerNew.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAlTayerNew.Designer.cs">
+      <DependentUpon>frmAlTayerNew.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAlTayer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAlTayer.Designer.cs">
+      <DependentUpon>frmAlTayer.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helper.cs" />
+    <Compile Include="Ini.cs" />
+    <Compile Include="License.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="License.designer.cs">
+      <DependentUpon>License.cs</DependentUpon>
+    </Compile>
+    <Compile Include="logs.cs" />
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MDIParent1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MDIParent1.Designer.cs">
+      <DependentUpon>MDIParent1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="msrDllSignatures.cs" />
+    <Compile Include="NativeMethods.cs" />
+    <Compile Include="OAKListView.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="obj\Debug\.NETFramework,Version=v4.7.2.AssemblyAttributes.cs" />
+    <Compile Include="Odbc.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Odbc.designer.cs">
+      <DependentUpon>Odbc.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ODBCDriver.cs" />
+    <Compile Include="ODBCDSN.cs" />
+    <Compile Include="ODBCManager.cs" />
+    <Compile Include="ODBCSettings.cs" />
+    <Compile Include="PhotoLocation.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PhotoLocation.designer.cs">
+      <DependentUpon>PhotoLocation.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PublicDataUtils.cs" />
+    <Compile Include="SelectReader.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SelectReader.designer.cs">
+      <DependentUpon>SelectReader.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SimpleEncrypt.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAlTayerNew.resx">
+      <DependentUpon>frmAlTayerNew.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAlTayer.resx">
+      <DependentUpon>frmAlTayer.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="License.resx">
+      <DependentUpon>License.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MDIParent1.resx">
+      <DependentUpon>MDIParent1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OAKListView.resx">
+      <DependentUpon>OAKListView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="obj\Debug\EIDAutoPoppulate.Form1.resources" />
+    <EmbeddedResource Include="obj\Debug\EIDAutoPoppulate.MainForm.resources" />
+    <EmbeddedResource Include="obj\Debug\EIDAutoPoppulate.ODBC.Odbc.resources" />
+    <EmbeddedResource Include="obj\Debug\EIDAutoPoppulate.PhotoLocation.resources" />
+    <EmbeddedResource Include="obj\Debug\EIDAutoPoppulate.SelectReader.resources" />
+    <EmbeddedResource Include="obj\Debug\EIDScanApp.License.resources" />
+    <EmbeddedResource Include="obj\Debug\EIDScanV2.frmAlTayer.resources" />
+    <EmbeddedResource Include="obj\Debug\EIDScanV2.frmAlTayerNew.resources" />
+    <EmbeddedResource Include="obj\Debug\EIDScanV2.MDIParent1.resources" />
+    <EmbeddedResource Include="obj\Debug\EIDScanV2.Properties.Resources.resources" />
+    <EmbeddedResource Include="obj\Debug\OAKControls.OAKListView.resources" />
+    <EmbeddedResource Include="obj\x86\Debug\EIDAutoPoppulate.Form1.resources" />
+    <EmbeddedResource Include="obj\x86\Debug\EIDAutoPoppulate.MainForm.resources" />
+    <EmbeddedResource Include="obj\x86\Debug\EIDAutoPoppulate.ODBC.Odbc.resources" />
+    <EmbeddedResource Include="obj\x86\Debug\EIDAutoPoppulate.PhotoLocation.resources" />
+    <EmbeddedResource Include="obj\x86\Debug\EIDAutoPoppulate.SelectReader.resources" />
+    <EmbeddedResource Include="obj\x86\Debug\EIDScanApp.License.resources" />
+    <EmbeddedResource Include="obj\x86\Debug\EIDScanApp.Properties.Resources.resources" />
+    <EmbeddedResource Include="obj\x86\Debug\OAKControls.OAKListView.resources" />
+    <EmbeddedResource Include="Odbc.resx">
+      <DependentUpon>Odbc.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PhotoLocation.resx">
+      <DependentUpon>PhotoLocation.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="SelectReader.resx">
+      <DependentUpon>SelectReader.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="bin\Config.db3" />
+    <None Include="bin\Debug\Config - Copy.db3" />
+    <None Include="bin\Debug\Config.db3" />
+    <None Include="bin\Debug\config_ap" />
+    <None Include="bin\Debug\config_li" />
+    <None Include="bin\Debug\config_lv_qa" />
+    <None Include="bin\Debug\config_pg" />
+    <None Include="bin\Debug\config_tk_qa" />
+    <None Include="bin\Debug\config_vg_qa" />
+    <None Include="bin\Debug\EIDAToolkit.lib" />
+    <None Include="bin\Debug\EIDAToolkit_2.0.0_20210927.log" />
+    <None Include="bin\Debug\EIDScanApp.exe.config" />
+    <None Include="bin\Debug\EIDScanApp.vshost.exe.config" />
+    <None Include="bin\Debug\EIDScanApp.vshost.exe.manifest" />
+    <None Include="bin\Debug\New\Dotfuscated\Config.db3" />
+    <None Include="bin\Debug\New\Dotfuscated\config_ap" />
+    <None Include="bin\Debug\New\Dotfuscated\config_li" />
+    <None Include="bin\Debug\New\Dotfuscated\config_lv_qa" />
+    <None Include="bin\Debug\New\Dotfuscated\config_pg" />
+    <None Include="bin\Debug\New\Dotfuscated\config_tk_qa" />
+    <None Include="bin\Debug\New\Dotfuscated\config_vg_qa" />
+    <None Include="bin\Debug\New\Dotfuscated\EIDAToolkit.lib" />
+    <None Include="bin\Debug\New\Dotfuscated\EIDAToolkit_1.4.1_20200719.log" />
+    <None Include="bin\Debug\New\Dotfuscated\EIDScanApp.exe.config" />
+    <None Include="bin\Debug\New\Dotfuscated\EIDScanApp.vshost.exe.config" />
+    <None Include="bin\Debug\New\Dotfuscated\EIDScanApp.vshost.exe.manifest" />
+    <None Include="bin\Debug\New\Dotfuscated\EIDScanV2.exe.config" />
+    <None Include="bin\Debug\New\Dotfuscated\sm.cfg" />
+    <None Include="bin\Debug\sm.cfg" />
+    <None Include="bin\Version-2-user-manual.docx" />
+    <None Include="EIDADesktopSampleApplication.snk" />
+    <None Include="obj\Debug\DesignTimeResolveAssemblyReferences.cache" />
+    <None Include="obj\Debug\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <None Include="obj\Debug\EIDScanV2.csproj.AssemblyReference.cache" />
+    <None Include="obj\Debug\EIDScanV2.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\Debug\EIDScanV2.csproj.GenerateResource.cache" />
+    <None Include="obj\Debug\EIDScanV2.csproj.ResolveComReference.cache" />
+    <None Include="obj\Debug\EIDScanV2.exe.config" />
+    <None Include="obj\x86\Debug\build.force" />
+    <None Include="obj\x86\Debug\DesignTimeResolveAssemblyReferences.cache" />
+    <None Include="obj\x86\Debug\DesignTimeResolveAssemblyReferencesInput.cache" />
+    <None Include="obj\x86\Debug\EIDScanApp.csproj.CoreCompileInputs.cache" />
+    <None Include="obj\x86\Debug\EIDScanApp.csproj.GenerateResource.Cache" />
+    <None Include="obj\x86\Debug\EIDScanApp.csprojAssemblyReference.cache" />
+    <None Include="obj\x86\Debug\EIDScanApp.csprojResolveAssemblyReference.cache" />
+    <None Include="packages.config" />
+    <None Include="Properties\app.manifest" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="sign.pfx" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="bin\Debug\Access_IS_MSR.dll" />
+    <Content Include="bin\Debug\BouncyCastle.Crypto.dll" />
+    <Content Include="bin\Debug\config_ap1.txt" />
+    <Content Include="bin\Debug\csv-32.ico" />
+    <Content Include="bin\Debug\DermalogCalibrateSDK.dll" />
+    <Content Include="bin\Debug\DermalogFourprintSegmentation2.dll" />
+    <Content Include="bin\Debug\DermalogImageContainer.dll" />
+    <Content Include="bin\Debug\DermalogLF.dll" />
+    <Content Include="bin\Debug\DermalogLFScanAPI.dll" />
+    <Content Include="bin\Debug\DermalogLiveScannerAPI.dll" />
+    <Content Include="bin\Debug\DermalogLiveScannerZF1.dll" />
+    <Content Include="bin\Debug\DermalogNistQualityCheck.dll" />
+    <Content Include="bin\Debug\DermalogPlugin.txt" />
+    <Content Include="bin\Debug\DermalogPluginZF1.dll" />
+    <Content Include="bin\Debug\DermalogTwoprintSegmentation.dll" />
+    <Content Include="bin\Debug\DermalogVC3.dll" />
+    <Content Include="bin\Debug\dsap-biopos-plugin.dll" />
+    <Content Include="bin\Debug\eid.ico" />
+    <Content Include="bin\Debug\EIDAToolkit.dll" />
+    <Content Include="bin\Debug\EIDScanApp.pdb" />
+    <Content Include="bin\Debug\EIDScanApp.vshost.exe" />
+    <Content Include="bin\Debug\iconfinder_doc_pdf_16223.png" />
+    <Content Include="bin\Debug\IDBoxMrz.dll" />
+    <Content Include="bin\Debug\IDCardToolkit.dll" />
+    <Content Include="bin\Debug\ImageCompress.dll" />
+    <Content Include="bin\Debug\itextsharp.dll" />
+    <Content Include="bin\Debug\KeyGenerator.dll" />
+    <Content Include="bin\Debug\lc.dll" />
+    <Content Include="bin\Debug\libcurl.dll" />
+    <Content Include="bin\Debug\libeay32.dll" />
+    <Content Include="bin\Debug\Microsoft.Office.Interop.Excel.dll" />
+    <Content Include="bin\Debug\MMMReaderDotNet20.dll" />
+    <Content Include="bin\Debug\MMMReaderDotNet40.dll" />
+    <Content Include="bin\Debug\MMMReaderLowLevelAPI.dll" />
+    <Content Include="bin\Debug\MMMReaderLowLevelJava.dll" />
+    <Content Include="bin\Debug\MorphoGLog.dll" />
+    <Content Include="bin\Debug\MORPHO_SDK.dll" />
+    <Content Include="bin\Debug\MSO100.dll" />
+    <Content Include="bin\Debug\MSOSECU.dll" />
+    <Content Include="bin\Debug\MSO_Sprs232.dll" />
+    <Content Include="bin\Debug\Mso_SpUsb.dll" />
+    <Content Include="bin\Debug\msvcp120.dll" />
+    <Content Include="bin\Debug\msvcp120d.dll" />
+    <Content Include="bin\Debug\msvcp140.dll" />
+    <Content Include="bin\Debug\msvcr120.dll" />
+    <Content Include="bin\Debug\msvcr120d.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.AXFS.ActiveXFSControls.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.AXFS.Private.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.AXFS.XFSCardReaderResource.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.AXFS.XFSCommonCore.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.AXFS.XFSSensorIndicatorResource.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.ClassConfigSchemaCore.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.ClassConfigurator.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.ClassConfiguratorCore.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.CriticalExceptionHandler.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.DatRec.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.IDatRec.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.IIndicatorSrv.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.IndicatorService.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.IResMan.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.PDCollection.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.ResMan.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.ResMan.Private.dll" />
+    <Content Include="bin\Debug\NCR.APTRA.WMICore.dll" />
+    <Content Include="bin\Debug\NcrSmartcardReader.dll" />
+    <Content Include="bin\Debug\NcrSmartcardReaderManaged.dll" />
+    <Content Include="bin\Debug\NcrSmartcardReaderMixed.dll" />
+    <Content Include="bin\Debug\Newtonsoft.Json.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\Access_IS_MSR.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\BouncyCastle.Crypto.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\config_ap1.txt" />
+    <Content Include="bin\Debug\New\Dotfuscated\eid.ico" />
+    <Content Include="bin\Debug\New\Dotfuscated\EIDAToolkit.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\EIDScanApp.pdb" />
+    <Content Include="bin\Debug\New\Dotfuscated\EIDScanApp.vshost.exe" />
+    <Content Include="bin\Debug\New\Dotfuscated\EIDScanV2.exe" />
+    <Content Include="bin\Debug\New\Dotfuscated\EIDScanV2.pdb" />
+    <Content Include="bin\Debug\New\Dotfuscated\iconfinder_doc_pdf_16223.png" />
+    <Content Include="bin\Debug\New\Dotfuscated\IDBoxMrz.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\IDCardToolkit.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\ImageCompress.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\itextsharp.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\KeyGenerator.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\lc.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\Map.xml" />
+    <Content Include="bin\Debug\New\Dotfuscated\Microsoft.Office.Interop.Excel.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\MMMReaderDotNet20.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\MMMReaderDotNet40.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\MMMReaderLowLevelAPI.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\MMMReaderLowLevelJava.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\MorphoGLog.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\MORPHO_SDK.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\MSO100.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\MSOSECU.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\MSO_Sprs232.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\Mso_SpUsb.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\msvcp120.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\msvcr120.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\Newtonsoft.Json.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\PCSCLib.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\PreEmptive.Attributes.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\PreEmptive.Attributes.xml" />
+    <Content Include="bin\Debug\New\Dotfuscated\SagemMSO1350.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\SecureMessagingAPI.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\SignatureUpgrade.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\System.Data.SQLite.dll" />
+    <Content Include="bin\Debug\New\Dotfuscated\technology-mg.jpg" />
+    <Content Include="bin\Debug\New\Dotfuscated\Timepaq Module.dll" />
+    <Content Include="bin\Debug\New\Dotfuscator1.xml" />
+    <Content Include="bin\Debug\PCSCLib.dll" />
+    <Content Include="bin\Debug\pdf-32.ico" />
+    <Content Include="bin\Debug\SagemMSO1350.dll" />
+    <Content Include="bin\Debug\Secugen.dll" />
+    <Content Include="bin\Debug\SecureMessagingAPI.dll" />
+    <Content Include="bin\Debug\sgfplib.dll" />
+    <Content Include="bin\Debug\sgwsqlib.dll" />
+    <Content Include="bin\Debug\SignatureUpgrade.dll" />
+    <Content Include="bin\Debug\System.Data.SQLite.dll" />
+    <Content Include="bin\Debug\System.Text.Json.dll" />
+    <Content Include="bin\Debug\tanfeethBanner.jpg" />
+    <Content Include="bin\Debug\technology-mg.jpg" />
+    <Content Include="bin\Debug\Timepaq Module.dll" />
+    <Content Include="bin\Debug\vccorlib120d.dll" />
+    <Content Include="bin\Debug\vcruntime140.dll" />
+    <Content Include="bin\Debug\ZFScanAPI.dll" />
+    <Content Include="eid.ico" />
+    <Content Include="EIDScanApp.csproj" />
+    <Content Include="obj\Debug\EIDScanV2.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\Debug\TempPE\Properties.Resources.Designer.cs.dll" />
+    <Content Include="obj\x86\Debug\EIDScanApp.csproj.FileListAbsolute.txt" />
+    <Content Include="obj\x86\Debug\EIDScanApp.exe" />
+    <Content Include="obj\x86\Debug\EIDScanApp.pdb" />
+    <Content Include="obj\x86\Debug\TempPE\Properties.Resources.Designer.cs.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Debug\New\Dotfuscated\New folder\" />
+    <Folder Include="bin\Release\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
