@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29102.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EIDScanV2", "EIDScanV2\EIDScanV2.csproj", "{2528BA03-0941-417D-BD02-F66D7E9D49B7}"
+EndProject
+Project("{54435603-DBB4-11D2-8724-00A0C9A8B90C}") = "Setup", "Setup\Setup.vdproj", "{1275EC95-83B2-4366-8F0A-9E9899191D6D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2528BA03-0941-417D-BD02-F66D7E9D49B7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2528BA03-0941-417D-BD02-F66D7E9D49B7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2528BA03-0941-417D-BD02-F66D7E9D49B7}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{2528BA03-0941-417D-BD02-F66D7E9D49B7}.Debug|x86.Build.0 = Debug|Any CPU
+		{2528BA03-0941-417D-BD02-F66D7E9D49B7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2528BA03-0941-417D-BD02-F66D7E9D49B7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2528BA03-0941-417D-BD02-F66D7E9D49B7}.Release|x86.ActiveCfg = Release|Any CPU
+		{2528BA03-0941-417D-BD02-F66D7E9D49B7}.Release|x86.Build.0 = Release|Any CPU
+		{1275EC95-83B2-4366-8F0A-9E9899191D6D}.Debug|Any CPU.ActiveCfg = Debug
+		{1275EC95-83B2-4366-8F0A-9E9899191D6D}.Debug|x86.ActiveCfg = Debug
+		{1275EC95-83B2-4366-8F0A-9E9899191D6D}.Release|Any CPU.ActiveCfg = Release
+		{1275EC95-83B2-4366-8F0A-9E9899191D6D}.Release|x86.ActiveCfg = Release
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4564F814-4212-4055-A084-B27EC169F8CB}
+	EndGlobalSection
+EndGlobal
